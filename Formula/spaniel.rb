@@ -7,22 +7,22 @@ class Spaniel < Formula
   on_macos do
     on_arm do
       url "https://github.com/zfogg/spaniel/releases/download/vmain/spaniel_main_darwin_arm64.tar.gz"
-      sha256 "e786b560cdffcd5e4b321d7b0e49208cbb6b4daa8c3e137b35540c85b94e2c9a"
+      sha256 "abf24fbb9539a4917470f2da014ae4e0e02a04c82cd39dff25f71705607b1df5"
     end
     on_intel do
       url "https://github.com/zfogg/spaniel/releases/download/vmain/spaniel_main_darwin_amd64.tar.gz"
-      sha256 "9ca7d9933acc820c15a18be2608c9055a5c199a646af193adc2476ed663366e2"
+      sha256 "b77e810bde747c4fca03178d46692d5288e48ea78043817509a0e9501710aaa6"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/zfogg/spaniel/releases/download/vmain/spaniel_main_linux_arm64.tar.gz"
-      sha256 "282f8f954e1637f2393d78137979e295bca7dc3fc2f51c781f5b82e7b0a6ac7c"
+      sha256 "ae2202661ee5085af6f1e0f4b0af5521d448bfe3945eee409ba76d8f94fbda6b"
     end
     on_intel do
       url "https://github.com/zfogg/spaniel/releases/download/vmain/spaniel_main_linux_amd64.tar.gz"
-      sha256 "fb1e00d45c4f44baca149aa764e6304d5625b9682afd6fc6c10b259d10c13d62"
+      sha256 "279fee4975873710912908fced272466629d7ed6d8bba6bda2262dfa3b8848cb"
     end
   end
 
